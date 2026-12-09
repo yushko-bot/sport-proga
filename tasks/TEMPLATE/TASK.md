@@ -1,0 +1,19 @@
+# TASK_ID
+- Mode:
+- Source / разрешение на передачу:
+- Owner:
+- Writer:
+- Verifier:
+- Status: NEW
+- Branch/base:
+- Time budget:
+- Language/environment:
+- Statement / acceptance criteria:
+- Constraints:
+- Proposed approach:
+- Correctness / complexity:
+- Expected edge cases:
+- Actual test commands and results:
+- Minimal counterexample / seed:
+- Next action:
+- Human submit decision / judge verdict:

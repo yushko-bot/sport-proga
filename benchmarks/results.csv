@@ -1,0 +1,1 @@
+date,task_id,role,model_id,thinking_mode,interface,time_budget_s,elapsed_s,judge_verdict,attempts,real_defects_found,false_positives,human_time_s,cost,notes
